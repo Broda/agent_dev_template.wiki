@@ -11,6 +11,7 @@ The repository remains the source of truth. This wiki is the readable guide for 
 ## Start Here
 
 - [[Example Workflow Session]] - a concrete simple-project walkthrough from idea capture to development work.
+- [[Command Reference]] - detailed pages for `/lab` commands and direct wrapper tools.
 - Repository: https://github.com/Broda/agent_dev_template
 - Stable entrypoints: `./scripts/lab`, `./scripts/finalize-project`, `./scripts/validate-governance`
 
@@ -23,3 +24,17 @@ The repository remains the source of truth. This wiki is the readable guide for 
 - `ideas/`, `sessions/`, `notes/`, and `exports/` stay at the root during brainstorming.
 - `.harness/history/` stores archived brainstorming history after finalization.
 
+## Reference Sections
+
+- [[Command Reference]]
+- [[finalize-project|Tool-finalize-project]]
+- [[validate-governance|Tool-validate-governance]]
+- [[project-harness|Tool-project-harness]]
+- [[maintenance wrappers|Tool-maintenance-wrappers]]
+- [[render-intent-docs|Tool-render-intent-docs]]
+- [[render-development-docs|Tool-render-development-docs]]
+- [[validate-brainstorming|Tool-validate-brainstorming]]
+- [[validate-development|Tool-validate-development]]
+- [[lab-note|Tool-lab-note]]
+- [[lab-sync|Tool-lab-sync]]
+- [[sync-plugin-skills|Tool-sync-plugin-skills]]
